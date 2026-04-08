@@ -27,3 +27,28 @@ A modern and responsive Digital Library System built using HTML, CSS, and JavaSc
 ---
 
 ## 📂 Project Structure
+## ▶️ How to Run
+
+1. Download or clone the repository
+2. Open `index.html` in your browser
+
+---
+
+## 📌 Future Improvements
+
+- Backend integration
+- User authentication
+- AI-based recommendations
+- Cloud storage
+
+---
+
+## 👨‍💻 Author
+
+Monu Jaiswal
+
+---
+
+## ⭐ Note
+
+This is a frontend-only project created for academic purposes.
